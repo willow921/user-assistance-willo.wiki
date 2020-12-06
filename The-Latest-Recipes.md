@@ -1,6 +1,6 @@
 ## Garlic Cracker Shrimp
 ### Ingredients:
-* 3 tbsp. fresh lemon juicer
+_3 tbsp. fresh lemon juicer_
 * 2 tbsp. olive oil
 * 1 tbsp. minced fresh garlic
 * 1 tbsp. chopped fresh parsley
