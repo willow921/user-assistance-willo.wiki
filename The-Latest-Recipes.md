@@ -1,4 +1,3 @@
-
 ## Garlic Cracker Shrimp
 ### Ingredients:
 * 3 tbsp. fresh lemon juicer
