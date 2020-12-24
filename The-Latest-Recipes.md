@@ -14,3 +14,4 @@
 
 > Serve 4
 **Per Serving**: 290 calories, 20g fat, 5g saturated fat, 60mg cholesterol, 90mg sodium, 4g carbohydrate, 1g fiber, 1g sugars, 19g protein
+![Garlic Cracker Shrimp](https://github.com/willow921/user-assistance-willo/blob/main/about-us-img-1.jpg)
