@@ -1,3 +1,8 @@
+# Table of Contents
+1. [Recipe](#Recipe)
+2. [Garlic Cracker Shrimp](#Garlic-Cracker-Shrimp)
+
+
 # Recipe
 ## Garlic Cracker Shrimp
 ### Ingredients:
