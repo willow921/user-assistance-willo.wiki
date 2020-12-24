@@ -2,11 +2,6 @@
 1. [Recipe](#Recipe)
 2. [Garlic Cracker Shrimp](#Garlic-Cracker-Shrimp)
 
-<div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
-      </a>
-</div>
 # Recipe
 ## Garlic Cracker Shrimp
 ### Ingredients:
